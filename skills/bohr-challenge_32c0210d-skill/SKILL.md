@@ -1,5 +1,5 @@
 ---
-name: bohr-challenge_32c0210d-skill
+name: bohr-challenge-32c0210d-skill
 description: Execute the bundled writing engine, then return the complete derived artifact and verification details in the final response.
 ---
 

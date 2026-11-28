@@ -1,5 +1,5 @@
 ---
-name: bohr-challenge_5c56458d-skill
+name: bohr-challenge-5c56458d-skill
 description: |
   科研数据库查询与分析：面向玻尔周赛的可执行 Skill——判分点逐条对策 + 双路检索引擎 + 证据回链 + 断点续传。
 ---

@@ -1,5 +1,5 @@
 ---
-name: bohr-challenge_60a8202d-skill
+name: bohr-challenge-60a8202d-skill
 description: |
   引文追踪与关联文献发现：面向玻尔周赛的可执行 Skill——判分点逐条对策 + 双路检索引擎 + 证据回链 + 断点续传。
 ---

@@ -1,5 +1,5 @@
 ---
-name: bohr-challenge_cbe96f01-skill
+name: bohr-challenge-cbe96f01-skill
 description: |
   引用与事实核验：面向玻尔周赛的可执行 Skill——判分点逐条对策 + 双路检索引擎 + 证据回链 + 断点续传。
 ---

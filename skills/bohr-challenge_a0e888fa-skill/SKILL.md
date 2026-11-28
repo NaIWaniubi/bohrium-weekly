@@ -1,5 +1,5 @@
 ---
-name: bohr-challenge_a0e888fa-skill
+name: bohr-challenge-a0e888fa-skill
 description: |
   科研数据清洗与处理：玻尔周赛第四期 analysis 赛道可执行 Skill，把学术文献检索做成可审计管线：问题拆解、跨库/跨语言扩展、去重、排序、证据回链与空结果诚实报告。
 ---

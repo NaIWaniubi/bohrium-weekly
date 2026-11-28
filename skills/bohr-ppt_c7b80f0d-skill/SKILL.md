@@ -1,5 +1,5 @@
 ---
-name: bohr-ppt_c7b80f0d-skill
+name: bohr-ppt-c7b80f0d-skill
 description: |
   论文转学术 PPT：玻尔周赛第四期 slides 赛道可执行 Skill，把论文/材料转成可编辑学术汇报：页面组织、证据映射、讲者备注与真实预览齐全。
 ---

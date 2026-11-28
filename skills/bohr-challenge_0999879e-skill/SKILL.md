@@ -1,5 +1,5 @@
 ---
-name: bohr-challenge_0999879e-skill
+name: bohr-challenge-0999879e-skill
 description: |
   论文质量审查：面向玻尔周赛的可执行 Skill——判分点逐条对策 + 双路检索引擎 + 证据回链 + 断点续传。
 ---

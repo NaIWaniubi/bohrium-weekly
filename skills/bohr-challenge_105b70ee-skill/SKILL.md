@@ -1,5 +1,5 @@
 ---
-name: bohr-challenge_105b70ee-skill
+name: bohr-challenge-105b70ee-skill
 description: |
   文献结论与数据提取：玻尔周赛第四期 reading 赛道可执行 Skill，把文献阅读做成结构化解析：文档/图表/公式/结论/证据/知识图谱都可复核，而不是只给摘要。
 ---

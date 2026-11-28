@@ -1,5 +1,5 @@
 ---
-name: bohr-challenge_0467f5db-skill
+name: bohr-challenge-0467f5db-skill
 description: |
   检索覆盖率与遗漏分析：面向玻尔周赛的可执行 Skill——判分点逐条对策 + 双路检索引擎 + 证据回链 + 断点续传。
 ---

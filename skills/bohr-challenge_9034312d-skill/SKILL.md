@@ -1,5 +1,5 @@
 ---
-name: bohr-challenge_9034312d-skill
+name: bohr-challenge-9034312d-skill
 description: |
   实验装置与技术路线图：玻尔周赛第四期 graphics 赛道可执行 Skill，把科研绘图做成可编辑、可渲染、可复核的图形生产：SVG 源文件 + PNG/PDF 预览 + 图形说明。
 ---

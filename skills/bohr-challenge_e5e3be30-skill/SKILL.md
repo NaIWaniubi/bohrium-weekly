@@ -1,5 +1,5 @@
 ---
-name: bohr-challenge_e5e3be30-skill
+name: bohr-challenge-e5e3be30-skill
 description: |
   文献证据溯源与事实核验：玻尔周赛第四期 reading 赛道可执行 Skill，把文献阅读做成结构化解析：文档/图表/公式/结论/证据/知识图谱都可复核，而不是只给摘要。
 ---

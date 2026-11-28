@@ -1,5 +1,5 @@
 ---
-name: bohr-challenge_5b90f5e9-skill
+name: bohr-challenge-5b90f5e9-skill
 description: |
   系统性文献检索与纳排筛选：面向玻尔周赛的可执行 Skill——判分点逐条对策 + 双路检索引擎 + 证据回链 + 断点续传。
 ---

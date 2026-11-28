@@ -1,5 +1,5 @@
 ---
-name: bohr-challenge_ad3e9357-skill
+name: bohr-challenge-ad3e9357-skill
 description: |
   专利与技术文献检索：面向玻尔周赛的可执行 Skill——判分点逐条对策 + 双路检索引擎 + 证据回链 + 断点续传。
 ---

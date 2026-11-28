@@ -1,5 +1,5 @@
 ---
-name: bohr-challenge_a2909a72-skill
+name: bohr-challenge-a2909a72-skill
 description: |
   学术文献检索：玻尔周赛第四期 search 赛道可执行 Skill，把学术文献检索做成可审计管线：问题拆解、跨库/跨语言扩展、去重、排序、证据回链与空结果诚实报告。
 ---

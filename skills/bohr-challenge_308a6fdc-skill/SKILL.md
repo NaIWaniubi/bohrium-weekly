@@ -1,5 +1,5 @@
 ---
-name: bohr-challenge_308a6fdc-skill
+name: bohr-challenge-308a6fdc-skill
 description: Execute the bundled writing engine, then return the complete derived artifact and verification details in the final response.
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: bohr-challenge_2dd1f64c-skill
+name: bohr-challenge-2dd1f64c-skill
 description: |
   文献筛选与智能排序：面向玻尔周赛的可执行 Skill——判分点逐条对策 + 双路检索引擎 + 证据回链 + 断点续传。
 ---

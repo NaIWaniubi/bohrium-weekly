@@ -1,5 +1,5 @@
 ---
-name: bohr-challenge_cf1995b5-skill
+name: bohr-challenge-cf1995b5-skill
 description: |
   实验方案生成与优化：面向玻尔周赛的可执行 Skill——判分点逐条对策 + 双路检索引擎 + 证据回链 + 断点续传。
 ---

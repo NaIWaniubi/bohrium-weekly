@@ -1,5 +1,5 @@
 ---
-name: bohr-product_arena_08_3027d350-skill
+name: bohr-product-arena-08-3027d350-skill
 description: |
   阅读01｜文献文档解析：玻尔周赛第四期 reading 赛道可执行 Skill，把文献阅读做成结构化解析：文档/图表/公式/结论/证据/知识图谱都可复核，而不是只给摘要。
 ---

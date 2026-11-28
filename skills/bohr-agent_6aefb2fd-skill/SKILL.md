@@ -1,5 +1,5 @@
 ---
-name: bohr-agent_6aefb2fd-skill
+name: bohr-agent-6aefb2fd-skill
 description: |
   多步骤数据分析 Agent：面向玻尔周赛的可执行 Skill——判分点逐条对策 + 双路检索引擎 + 证据回链 + 断点续传。
 ---

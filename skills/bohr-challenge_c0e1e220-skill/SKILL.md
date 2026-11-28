@@ -1,5 +1,5 @@
 ---
-name: bohr-challenge_c0e1e220-skill
+name: bohr-challenge-c0e1e220-skill
 description: |
   统计分析与结果解读：面向玻尔周赛的可执行 Skill——判分点逐条对策 + 双路检索引擎 + 证据回链 + 断点续传。
 ---

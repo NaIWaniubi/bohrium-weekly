@@ -1,5 +1,5 @@
 ---
-name: bohr-challenge_20870c35-skill
+name: bohr-challenge-20870c35-skill
 description: |
   学术汇报内容组织：玻尔周赛第四期 slides 赛道可执行 Skill，把论文/材料转成可编辑学术汇报：页面组织、证据映射、讲者备注与真实预览齐全。
 ---

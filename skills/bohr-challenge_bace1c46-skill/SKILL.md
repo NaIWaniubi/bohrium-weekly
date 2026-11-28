@@ -1,5 +1,5 @@
 ---
-name: bohr-challenge_bace1c46-skill
+name: bohr-challenge-bace1c46-skill
 description: |
   文献研究质量评价：面向玻尔周赛的可执行 Skill——判分点逐条对策 + 双路检索引擎 + 证据回链 + 断点续传。
 ---

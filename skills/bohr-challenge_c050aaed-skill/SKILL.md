@@ -1,5 +1,5 @@
 ---
-name: bohr-challenge_c050aaed-skill
+name: bohr-challenge-c050aaed-skill
 description: |
   阅读批注与知识沉淀：面向玻尔周赛的可执行 Skill——判分点逐条对策 + 双路检索引擎 + 证据回链 + 断点续传。
 ---

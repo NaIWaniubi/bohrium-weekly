@@ -1,5 +1,5 @@
 ---
-name: bohr-challenge_9e7302fd-skill
+name: bohr-challenge-9e7302fd-skill
 description: |
   研究方法与统计审查：面向玻尔周赛的可执行 Skill——判分点逐条对策 + 双路检索引擎 + 证据回链 + 断点续传。
 ---

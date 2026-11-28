@@ -1,5 +1,5 @@
 ---
-name: bohr-agent_f8fb8bda-skill
+name: bohr-agent-f8fb8bda-skill
 description: |
   深度研究 Agent：面向玻尔周赛的可执行 Skill——判分点逐条对策 + 双路检索引擎 + 证据回链 + 断点续传。
 ---

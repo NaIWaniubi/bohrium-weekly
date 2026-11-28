@@ -1,5 +1,5 @@
 ---
-name: bohr-challenge_041f89c5-skill
+name: bohr-challenge-041f89c5-skill
 description: |
   科研选题与创新性评估：面向玻尔周赛的可执行 Skill——判分点逐条对策 + 双路检索引擎 + 证据回链 + 断点续传。
 ---

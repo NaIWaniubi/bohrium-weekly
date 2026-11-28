@@ -1,5 +1,5 @@
 ---
-name: bohr-challenge_9ec929fe-skill
+name: bohr-challenge-9ec929fe-skill
 description: |
   科研代码生成与执行：面向玻尔周赛的可执行 Skill——判分点逐条对策 + 双路检索引擎 + 证据回链 + 断点续传。
 ---

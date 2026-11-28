@@ -1,5 +1,5 @@
 ---
-name: bohr-challenge_16d4414d-skill
+name: bohr-challenge-16d4414d-skill
 description: |
   论文逻辑与论证审查：面向玻尔周赛的可执行 Skill——判分点逐条对策 + 双路检索引擎 + 证据回链 + 断点续传。
 ---

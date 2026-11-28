@@ -1,5 +1,5 @@
 ---
-name: bohr-challenge_e7598a44-skill
+name: bohr-challenge-e7598a44-skill
 description: |
   科研问题驱动检索：面向玻尔周赛的可执行 Skill——判分点逐条对策 + 双路检索引擎 + 证据回链 + 断点续传。
 ---

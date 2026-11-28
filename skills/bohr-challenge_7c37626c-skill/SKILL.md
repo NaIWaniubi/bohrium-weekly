@@ -1,5 +1,5 @@
 ---
-name: bohr-challenge_7c37626c-skill
+name: bohr-challenge-7c37626c-skill
 description: |
   公式解析与数学推理：玻尔周赛第四期 reading 赛道可执行 Skill，把文献阅读做成结构化解析：文档/图表/公式/结论/证据/知识图谱都可复核，而不是只给摘要。
 ---

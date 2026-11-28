@@ -1,5 +1,5 @@
 ---
-name: bohr-challenge_caca73b2-skill
+name: bohr-challenge-caca73b2-skill
 description: Execute the bundled writing engine, then return the complete derived artifact and verification details in the final response.
 ---
 

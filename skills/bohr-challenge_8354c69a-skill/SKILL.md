@@ -1,5 +1,5 @@
 ---
-name: bohr-challenge_8354c69a-skill
+name: bohr-challenge-8354c69a-skill
 description: |
   实验结果解释与异常分析：面向玻尔周赛的可执行 Skill——判分点逐条对策 + 双路检索引擎 + 证据回链 + 断点续传。
 ---

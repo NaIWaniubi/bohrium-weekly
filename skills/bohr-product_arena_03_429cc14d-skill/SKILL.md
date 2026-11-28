@@ -1,5 +1,5 @@
 ---
-name: bohr-product_arena_03_429cc14d-skill
+name: bohr-product-arena-03-429cc14d-skill
 description: Execute the bundled writing engine, then return the complete derived artifact and verification details in the final response.
 ---
 

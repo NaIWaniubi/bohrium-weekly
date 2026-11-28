@@ -1,5 +1,5 @@
 ---
-name: bohr-challenge_51977f9b-skill
+name: bohr-challenge-51977f9b-skill
 description: |
   系统性文献综述：面向玻尔周赛的可执行 Skill——判分点逐条对策 + 双路检索引擎 + 证据回链 + 断点续传。
 ---
